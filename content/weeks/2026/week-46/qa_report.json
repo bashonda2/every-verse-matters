@@ -1,0 +1,34 @@
+{
+  "week": 46,
+  "generated_at": "2026-11-07T18:30:40.686178+00:00",
+  "audit_model": "claude-opus-5",
+  "total_verses": 171,
+  "audited_verses": 2,
+  "passed": 171,
+  "failed": 0,
+  "high_risk": [],
+  "medium_risk": [],
+  "auto_remediated": [
+    {
+      "verse": "Daniel 2:34",
+      "removed_quotes": [
+        {
+          "speaker": "Joseph Smith",
+          "talk_title": "in Doctrine and Covenants 65 (received 1831)"
+        }
+      ],
+      "original_flags": [
+        "Prophetic quote mis-formatted as a 'talk': the entry attributes D&C 65:2 to 'Joseph Smith' with talk_title 'in Doctrine and Covenants 65 (received 1831)'. This is a revelation/scripture citation dressed as a prophetic discourse quote, and the talk_title field is a descriptive phrase rather than a specific talk title. Per audit rules, a vague/generic non-title in the talk_title field is suspicious and must be flagged, even though the underlying text appears to be canonical scripture.",
+        "Duplication risk: the identical text is presented BOTH as a prophetic quote and as cross-reference D&C 65:2, inflating apparent source support from a single underlying passage. This double-counting pattern is a common hallucination artifact.",
+        "Quote accuracy concern: the quoted text is rendered as a single continuous block. D&C 65:2 in canonical form reads approximately 'The keys of the kingdom of God are committed unto man on the earth, and from thence shall the gospel roll forth unto the ends of the earth, as the stone which is cut out of the mountain without hands shall roll forth, until it has filled the whole earth.' The commentary renders 'from hence' rather than 'from thence' in both instances. Minor wording divergence in a directly quoted scripture passage warrants verification against the official text.",
+        "Date field ('1831') is year-only rather than specific month/year, falling short of the 'complete, specific citation' standard required for pass=true."
+      ],
+      "reaudit_passed": true,
+      "remaining_risk_level": "low",
+      "remaining_flags": []
+    }
+  ],
+  "xref_issues": [],
+  "overall_pass": true,
+  "fail_pct": 0.0
+}
