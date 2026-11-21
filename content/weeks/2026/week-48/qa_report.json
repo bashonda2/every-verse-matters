@@ -1,0 +1,48 @@
+{
+  "week": 48,
+  "generated_at": "2026-11-21T19:40:00.766107+00:00",
+  "audit_model": "claude-opus-5",
+  "total_verses": 181,
+  "audited_verses": 2,
+  "passed": 180,
+  "failed": 1,
+  "high_risk": [
+    {
+      "verse": "Amos 8:11",
+      "risk_level": "high",
+      "flags": [
+        "Cross-reference D&C 1:11-14 appears to contain a misattributed/conflated quotation. The language 'they shall hear my voice and see me, but not with carnal neither natural eyes, but with spiritual eyes' is from D&C 67:10-12, not D&C 1:11-14. D&C 1:11-14 reads 'Wherefore, the voice of the Lord is unto the ends of the earth... And the arm of the Lord shall be revealed... they who will not hear the voice of the Lord... shall be cut off.' The quoted text does not match the cited verse.",
+        "Cross-reference Amos 7:10-13 contains a quotation rendered as 'Never prophesy again at Bethel,' which does not match the King James Version language ('but prophesy not again any more at Bethel'). The quote is presented in quotation marks as if direct, but appears to be a paraphrase or a different translation presented without attribution.",
+        "Cross-reference Amos 7:10-13 states 'Amos responds with a curse.' Amos 7:14-17 contains a prophecy of judgment against Amaziah, which is a plausible but loose characterization; the described connection partially overstates what the cited passage contains within the stated verse range (10-13), since Amos's response begins in verse 14."
+      ]
+    }
+  ],
+  "medium_risk": [],
+  "auto_remediated": [
+    {
+      "verse": "Amos 8:11",
+      "removed_quotes": [
+        {
+          "speaker": "Boyd K. Packer",
+          "talk_title": "\"The Word of Wisdom: The Principle and the Promises\""
+        }
+      ],
+      "original_flags": [
+        "QUOTE_ATTRIBUTION_MISMATCH: The quote attributed to Boyd K. Packer is about the nature and conditions of personal revelation, but the cited talk title is 'The Word of Wisdom: The Principle and the Promises' (October 1996) — a talk about health and obedience to the Word of Wisdom. A revelation-themed quote does not plausibly belong to a Word of Wisdom talk. This suggests either a fabricated talk title or a real quote spliced onto the wrong source. High suspicion of hallucinated citation.",
+        "QUOTE_INTEGRITY: The quote contains an ellipsis and a bracketed editorial insertion ('... [but] when properly pursued'). Bracketed insertions indicate the text has been altered or reconstructed rather than reproduced verbatim, which is a common signature of AI-generated paraphrase presented as direct quotation.",
+        "CROSS_REFERENCE_CONTENT_MISMATCH: D&C 1:11-14 is described as containing 'The day cometh that they shall hear my voice and see me, but not with carnal neither natural eyes, but with spiritual eyes...' That language belongs to D&C 1:2 and D&C 67:10-ish territory, not to D&C 1:11-14. D&C 1:11-14 concerns hearkening to the voice of the Lord and the warning that those who will not hear shall be cut off. The quoted text does not match the cited verse range.",
+        "CROSS_REFERENCE_QUOTE_ACCURACY: Amos 7:10-13 is rendered as Amaziah saying 'Never prophesy again at Bethel.' The KJV text reads 'prophesy not again any more at Beth-el.' The commentary also states 'Amos responds with a curse,' which compresses and mischaracterizes Amos 7:14-17 (Amos first disclaims prophetic lineage, then pronounces judgment). Presented in quotation marks, this is an inaccurate quotation."
+      ],
+      "reaudit_passed": false,
+      "remaining_risk_level": "high",
+      "remaining_flags": [
+        "Cross-reference D&C 1:11-14 appears to contain a misattributed/conflated quotation. The language 'they shall hear my voice and see me, but not with carnal neither natural eyes, but with spiritual eyes' is from D&C 67:10-12, not D&C 1:11-14. D&C 1:11-14 reads 'Wherefore, the voice of the Lord is unto the ends of the earth... And the arm of the Lord shall be revealed... they who will not hear the voice of the Lord... shall be cut off.' The quoted text does not match the cited verse.",
+        "Cross-reference Amos 7:10-13 contains a quotation rendered as 'Never prophesy again at Bethel,' which does not match the King James Version language ('but prophesy not again any more at Bethel'). The quote is presented in quotation marks as if direct, but appears to be a paraphrase or a different translation presented without attribution.",
+        "Cross-reference Amos 7:10-13 states 'Amos responds with a curse.' Amos 7:14-17 contains a prophecy of judgment against Amaziah, which is a plausible but loose characterization; the described connection partially overstates what the cited passage contains within the stated verse range (10-13), since Amos's response begins in verse 14."
+      ]
+    }
+  ],
+  "xref_issues": [],
+  "overall_pass": false,
+  "fail_pct": 0.6
+}
