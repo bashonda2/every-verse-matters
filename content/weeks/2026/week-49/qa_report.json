@@ -1,0 +1,34 @@
+{
+  "week": 49,
+  "generated_at": "2026-11-28T20:51:54.444909+00:00",
+  "audit_model": "claude-opus-5",
+  "total_verses": 207,
+  "audited_verses": 2,
+  "passed": 207,
+  "failed": 0,
+  "high_risk": [],
+  "medium_risk": [],
+  "auto_remediated": [
+    {
+      "verse": "Habakkuk 2:14",
+      "removed_quotes": [
+        {
+          "speaker": "Russell M. Nelson",
+          "talk_title": "\"Let God Prevail\""
+        }
+      ],
+      "original_flags": [
+        "Prophetic quote attributed to Russell M. Nelson from 'Let God Prevail' (October 2020 General Conference) — while the talk title and date are real and specific, the quoted language ('In the last days, the knowledge of the Lord shall cover the earth as the waters cover the sea. We are fortunate to live when the gospel is being restored in its fullness, when personal revelation through the Holy Ghost can guide us.') reads as generic, thematically-generated filler rather than President Nelson's distinctive phrasing in that address, which centered on the covenant house of Israel, the meaning of 'Israel' as 'let God prevail,' and the gathering of Israel. The quote appears constructed to match the verse rather than drawn from the talk. Possible fabricated or paraphrased-as-direct quotation.",
+        "Quote may be a paraphrase presented as a direct quotation attributed to a specific living Church President — elevated reputational risk.",
+        "D&C 76:24 cross-reference connection appears mismatched: D&C 76:24 states that by Christ 'the worlds are and were created, and the inhabitants thereof are begotten sons and daughters unto God.' It does not describe 'light and knowledge filling celestial realms.' The described connection does not match the cited verse's actual content. (D&C 88:6-13 or D&C 76:70 would be more plausible for the described idea.)",
+        "1 Corinthians 15:28 connection is defensible but interpretively loose; 'all in all' is a subjection/consummation statement rather than a knowledge-saturation parallel. Low-to-moderate concern relative to the above."
+      ],
+      "reaudit_passed": true,
+      "remaining_risk_level": "low",
+      "remaining_flags": []
+    }
+  ],
+  "xref_issues": [],
+  "overall_pass": true,
+  "fail_pct": 0.0
+}
