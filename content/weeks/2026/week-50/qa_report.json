@@ -1,0 +1,68 @@
+{
+  "week": 50,
+  "generated_at": "2026-12-05T20:50:59.029122+00:00",
+  "audit_model": "claude-opus-5",
+  "total_verses": 182,
+  "audited_verses": 4,
+  "passed": 181,
+  "failed": 1,
+  "high_risk": [
+    {
+      "verse": "Zechariah 2:13",
+      "risk_level": "high",
+      "flags": [
+        "Cross-reference D&C 29:1-2 description appears inaccurate: the cited passage opens with 'Listen to the voice of Jesus Christ, your Redeemer' and speaks of gathering the elect and forgiveness of sins; it does not 'command silence.' The claimed 'silence before revelation' connection does not match the actual content of the cited verse.",
+        "Cross-reference D&C 38:1 description appears partially mismatched: the verse identifies Christ as 'the Great I AM' and describes His knowledge of all things, but it contains no command to silence. The connection described ('Zechariah's command to silence anticipates the demand for obedience') is an interpretive leap not supported by the cited text.",
+        "Hebrew transliterations appear garbled or fabricated: Habakkuk 2:20 connection renders the silence command as 'has' and Zephaniah 1:7 as 'his' — the actual Hebrew interjection is 'has' (hasah/hās), and the inconsistent, corrupted rendering across two entries suggests unreliable linguistic detail.",
+        "Psalm 44:23 connection is an interpretive claim ('This verse in Zechariah is the prophetic answer') presented as established linkage; the two texts are not canonically or linguistically linked beyond thematic resonance."
+      ]
+    }
+  ],
+  "medium_risk": [],
+  "auto_remediated": [
+    {
+      "verse": "Zechariah 2:13",
+      "removed_quotes": [
+        {
+          "speaker": "Boyd K. Packer",
+          "talk_title": "Revelation in a Changing World"
+        }
+      ],
+      "original_flags": [
+        "Prophetic quote attribution is suspicious: 'Revelation in a Changing World' attributed to Boyd K. Packer, October 2014. Boyd K. Packer's known general conference addresses do not include this title, and the title pattern is generic enough to be plausibly fabricated. The quoted language ('noise and the clamor and the cacophony') resembles Packer's known rhetorical style, which makes a synthesized/invented quote more likely rather than less. High risk of fabricated or misattributed citation.",
+        "Cross-reference D&C 29:1-2 connection is misdescribed: D&C 29:1-2 reads 'Listen to the voice of Jesus Christ... who will gather his people even as a hen gathereth her chickens.' It does not command silence. The claimed 'commands silence and obedience' element appears invented to fit the thematic pattern. ('Hearken, O ye people of my church' is the opening of D&C 1:1, not D&C 29:1.) Verse content does not match the described connection.",
+        "Cross-reference D&C 38:1 connection is partially misdescribed: D&C 38:1 identifies the Lord as 'the Great I AM' but contains no command to silence; the stated link to 'Zechariah's command to silence' is an interpretive leap presented as textual parallel.",
+        "Cross-reference Habakkuk 2:20 contains a garbled or fabricated Hebrew transliteration: the text claims the 'identical command has (Be silent)'. The actual Hebrew term in both Habakkuk 2:20 and Zechariah 2:13 is 'has' / 'hāsâ' rendered inconsistently, and the Zephaniah 1:7 entry renders the same word as 'his'. Inconsistent and apparently invented linguistic data within the same commentary.",
+        "Cross-reference Psalm 44:23 connection overstates the textual relationship: the 'awakening' language in Zechariah 2:13 ('he is raised up out of his holy habitation') is presented as a direct prophetic answer to Psalm 44:23, which is an interpretive claim stated as established fact."
+      ],
+      "reaudit_passed": false,
+      "remaining_risk_level": "high",
+      "remaining_flags": [
+        "Cross-reference D&C 29:1-2 description appears inaccurate: the cited passage opens with 'Listen to the voice of Jesus Christ, your Redeemer' and speaks of gathering the elect and forgiveness of sins; it does not 'command silence.' The claimed 'silence before revelation' connection does not match the actual content of the cited verse.",
+        "Cross-reference D&C 38:1 description appears partially mismatched: the verse identifies Christ as 'the Great I AM' and describes His knowledge of all things, but it contains no command to silence. The connection described ('Zechariah's command to silence anticipates the demand for obedience') is an interpretive leap not supported by the cited text.",
+        "Hebrew transliterations appear garbled or fabricated: Habakkuk 2:20 connection renders the silence command as 'has' and Zephaniah 1:7 as 'his' — the actual Hebrew interjection is 'has' (hasah/hās), and the inconsistent, corrupted rendering across two entries suggests unreliable linguistic detail.",
+        "Psalm 44:23 connection is an interpretive claim ('This verse in Zechariah is the prophetic answer') presented as established linkage; the two texts are not canonically or linguistically linked beyond thematic resonance."
+      ]
+    },
+    {
+      "verse": "Zechariah 13:9",
+      "removed_quotes": [
+        {
+          "speaker": "Elder James E. Faust",
+          "talk_title": "The Refiner's Fire"
+        }
+      ],
+      "original_flags": [
+        "Prophetic quote attribution raises date/title verification concerns: 'The Refiner's Fire' attributed to Elder James E. Faust, 'May 1979 General Conference.' James E. Faust was called to the Quorum of the Twelve in 1978 and spoke frequently, but this title-plus-date pairing cannot be confirmed from the commentary itself and the May date corresponds to the published Ensign issue rather than an April conference session — a pattern commonly produced when citations are reconstructed rather than retrieved. Verify against the official General Conference archive before publication.",
+        "Quote length and composite structure: the quoted passage runs four sentences and shifts topic mid-quote (tests and temptations → God's foreknowledge → God does not need help punishing → what God wants → refining metaphor). This stitched quality is characteristic of paraphrased or merged source material presented as a continuous verbatim quotation. If any portion is paraphrase, direct-quote attribution to a named Apostle is not acceptable.",
+        "No page, paragraph, or Ensign volume citation provided to anchor the quotation."
+      ],
+      "reaudit_passed": true,
+      "remaining_risk_level": "low",
+      "remaining_flags": []
+    }
+  ],
+  "xref_issues": [],
+  "overall_pass": false,
+  "fail_pct": 0.5
+}
